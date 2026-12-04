@@ -2101,8 +2101,53 @@ html[data-theme="light"] #cookieBar{background:#fff;color:#0a101d;border-color:#
 </script>
 <!-- === VOZPRONTA: TEMA + COOKIES - КОНЕЦ === -->
   ...твой прошлый блок про тему...
-<!-- === FIX СВЕТЛАЯ ТЕМА === -->
-...этот новый код...
+<!-- === FIX 2 СВЕТЛАЯ ТЕМА - РАБОЧИЙ === -->
+<style>
+html[data-theme="light"] .bg-\[\#0a101d\],
+html[data-theme="light"] .bg-\[\#0e1729\],
+html[data-theme="light"] .bg-\[\#090d16\]\/80,
+html[data-theme="light"] .bg-\[\#090d16\]\/90,
+html[data-theme="light"] .bg-\[\#0f1626\],
+html[data-theme="light"] .bg-\[var\(--surface\)\],
+html[data-theme="light"] .bg-\[var\(--surface-2\)\],
+html[data-theme="light"] .from-\[\#10241a\]{
+  background-color:#ffffff !important;
+  background-image:none !important;
+  border-color:#d6dde8 !important;
+}
+
+/* Все тёмные тексты -> чёрные */
+html[data-theme="light"] .text-white,
+html[data-theme="light"] .text-\[\#c8d3da\],
+html[data-theme="light"] .text-\[\#aebac1\],
+html[data-theme="light"] .text-\[\#8696a0\],
+html[data-theme="light"] .text-\[\#d9fdd3\],
+html[data-theme="light"] .text-\[\#a8c5bc\]{
+  color:#0a101d !important;
+}
+
+/* Карточки мнений */
+html[data-theme="light"] #opiniones article{
+  background:#ffffff !important;
+}
+html[data-theme="light"] #opiniones article p,
+html[data-theme="light"] #opiniones article span{
+  color:#0a101d !important;
+}
+html[data-theme="light"] #opiniones .text-\[var\(--muted\)\]{
+  color:#55627a !important;
+}
+
+/* Зелёные кнопки НЕ трогаем */
+html[data-theme="light"] .bg-\[var\(--green\)\]{
+  background-color:#25D366 !important;
+  color:#06110a !important;
+}
+html[data-theme="light"] .bg-\[var\(--green\)\] *{
+  color:#06110a !important;
+}
+</style>
+<!-- === КОНЕЦ FIX 2 === -->
 </body>
 </body>
 </html>
