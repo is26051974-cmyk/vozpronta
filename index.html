@@ -2184,5 +2184,24 @@ html[data-theme="light"] #inicio .max-w-\[400px\] .text-\[\#ff9f43\]{
 }
 </style>
 <!-- === КОНЕЦ FIX 3 === -->
+  <!-- === FIX 4 - УБИРАЕМ ПЛАШКИ, КОТОРЫЕ НАЕЗЖАЮТ НА ТЕЛЕФОН === -->
+<style>
+/* Прячем 2 плашки, которые наезжают на телефон */
+#inicio .absolute{
+  display:none !important;
+}
+/* Нижняя плашка внутри телефона - делаем чтобы не обрезалась */
+#inicio .max-w-\[400px\] p{
+  white-space:normal !important;
+  overflow:visible !important;
+  max-width:100% !important;
+}
+/* Чуть больше места телефону, чтобы ничего не наезжало */
+#inicio .max-w-\[400px\]{
+  margin-top:8px !important;
+  margin-bottom:8px !important;
+}
+</style>
+<!-- === КОНЕЦ FIX 4 === -->
 </body>
 </html>
