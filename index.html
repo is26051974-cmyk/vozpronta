@@ -2148,6 +2148,41 @@ html[data-theme="light"] .bg-\[var\(--green\)\] *{
 }
 </style>
 <!-- === КОНЕЦ FIX 2 === -->
-</body>
+  <!-- === FIX 3 - ТЕЛЕФОН ОСТАЁТСЯ ТЁМНЫМ === -->
+<style>
+/* Телефон в шапке - всегда тёмный, как настоящий WhatsApp */
+html[data-theme="light"] #inicio .max-w-\[400px\],
+html[data-theme="light"] #inicio .max-w-\[400px\] > div{
+  background-color:#071018 !important;
+  background-image:none !important;
+  border-color:#2f3c59 !important;
+}
+html[data-theme="light"] #inicio .max-w-\[400px\] .bg-\[\#0b141a\],
+html[data-theme="light"] #inicio .max-w-\[400px\] .bg-\[\#202c33\],
+html[data-theme="light"] #inicio .max-w-\[400px\] .bg-\[\#182229\],
+html[data-theme="light"] #inicio .max-w-\[400px\] .bg-\[\#2a3942\]{
+  background-color:inherit !important;
+}
+html[data-theme="light"] #inicio .max-w-\[400px\] .bg-\[\#005c4b\]{
+  background-color:#005c4b !important;
+}
+html[data-theme="light"] #inicio .max-w-\[400px\] .bg-\[\#004b3e\]{
+  background-color:#004b3e !important;
+}
+/* Тексты внутри телефона - возвращаем светлые */
+html[data-theme="light"] #inicio .max-w-\[400px\] p,
+html[data-theme="light"] #inicio .max-w-\[400px\] span{
+  color:#d9fdd3 !important;
+}
+html[data-theme="light"] #inicio .max-w-\[400px\] .text-\[\#8696a0\],
+html[data-theme="light"] #inicio .max-w-\[400px\] .text-\[\#aebac1\],
+html[data-theme="light"] #inicio .max-w-\[400px\] .text-\[\#c8d3da\]{
+  color:#c8d3da !important;
+}
+html[data-theme="light"] #inicio .max-w-\[400px\] .text-\[\#ff9f43\]{
+  color:#ff9f43 !important;
+}
+</style>
+<!-- === КОНЕЦ FIX 3 === -->
 </body>
 </html>
