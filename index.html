@@ -2225,5 +2225,43 @@ html[data-theme="light"] #inicio .max-w-\[400px\] .rounded-full{
 }
 </style>
 <!-- === КОНЕЦ FIX 5 === -->
+  <!-- === FIX 6 - КНОПКА ТЕМЫ НЕ МЕШАЕТ === -->
+<style>
+#themeBtn{
+  /* Было: bottom:86px - наезжала на контент */
+  /* Стало: сверху, маленькая, полупрозрачная */
+  top:76px !important;
+  bottom:auto !important;
+  right:12px !important;
+  width:36px !important;
+  height:36px !important;
+  font-size:17px !important;
+  opacity:.75 !important;
+  box-shadow:0 4px 12px rgba(0,0,0,.25) !important;
+}
+#themeBtn:active{
+  opacity:1 !important;
+  transform:scale(.95);
+}
+</style>
+<script>
+// Прячем кнопку когда листаешь вниз, показываем когда листаешь вверх
+(function(){
+  var btn = document.getElementById('themeBtn');
+  if(!btn) return;
+  var lastY = window.scrollY;
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    if(y > lastY && y > 200){
+      btn.style.transform = 'translateX(60px)';
+      btn.style.transition = 'transform .3s';
+    } else {
+      btn.style.transform = 'translateX(0)';
+    }
+    lastY = y;
+  }, {passive:true});
+})();
+</script>
+<!-- === КОНЕЦ FIX 6 === -->
 </body>
 </html>
