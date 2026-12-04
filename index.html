@@ -2203,5 +2203,27 @@ html[data-theme="light"] #inicio .max-w-\[400px\] .text-\[\#ff9f43\]{
 }
 </style>
 <!-- === КОНЕЦ FIX 4 === -->
+  <!-- === FIX 5 - ВОЗВРАЩАЕМ КРУГЛЫЕ УГЛЫ ТЕЛЕФОНУ === -->
+<style>
+/* Телефон - всегда круглый, в любой теме */
+html[data-theme="light"] #inicio .max-w-\[400px\],
+html[data-theme="light"] #inicio .max-w-\[400px\] > div,
+html[data-theme="light"] #inicio .rounded-\[2\.6rem\],
+html[data-theme="light"] #inicio .rounded-\[2rem\]{
+  border-radius:42px !important;
+  overflow:hidden !important;
+}
+html[data-theme="light"] #inicio .rounded-\[2rem\]{
+  border-radius:32px !important;
+}
+/* Внутренние пузырьки тоже круглые */
+html[data-theme="light"] #inicio .max-w-\[400px\] .rounded-2xl{
+  border-radius:16px !important;
+}
+html[data-theme="light"] #inicio .max-w-\[400px\] .rounded-full{
+  border-radius:9999px !important;
+}
+</style>
+<!-- === КОНЕЦ FIX 5 === -->
 </body>
 </html>
